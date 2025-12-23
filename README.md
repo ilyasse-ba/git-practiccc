@@ -1,3 +1,3 @@
 # Simple App
 
-This is a simple project to practice Git.
+This app is under active development.
